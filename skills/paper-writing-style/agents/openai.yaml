@@ -1,0 +1,6 @@
+interface:
+  display_name: "论文写作风格"
+  short_description: "沿用用户确认的系统论文文风：短句、常用词、准确比较，区分讨论与改稿"
+  default_prompt: "使用 $paper-writing-style 按我的论文文风审阅或润色这段，保留研究含义和叙述顺序；未明确要求写入时只提供文字草稿。"
+policy:
+  allow_implicit_invocation: true
